@@ -1,3 +1,13 @@
+body {
+    background-color: red !important;
+}
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap');
+
+body {
+    margin: 0;
+}
+
+
 /* Headings */
 h1, h2, h3 {
     font-family: 'Montserrat', sans-serif;
@@ -22,6 +32,7 @@ h3 {
     line-height: 1.33;
 }
 
+
 /* Body */
 p {
     font-family: 'Open Sans', sans-serif;
@@ -30,9 +41,4 @@ p {
     line-height: 1.6;
 }
 
-/* Buttons and navigation */
-button, nav {
-    font-family: 'Open Sans', sans-serif;
-    font-size: 16px;
-    font-weight: 600;
-}
+
